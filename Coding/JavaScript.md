@@ -75,6 +75,24 @@ const MyModule = require('./MyModule');
 As our browser support negates compatiblity with IE browsers older than version 9, all JS code **must** use the `'use strict'` statement either within each enclosing IIFE or at the top of each file in the case of Node modules.
 
 ## Objects
+Objects **should** be created in one of two styles:
+
+```
+// multi-line style:
+let objectname = {
+	property: 'value',
+	property2: 'value'
+};
+```
+
+```
+// single-line style (for shorter datasets)
+let objectname = { prop1: true, prop2: false };
+```
+
+If an object exceeds the line length requirements, it **must** be converted into a multi-line style syntax.
+
+In all cases, property names **should not** contain quotes unless the name is reserved or would otherwise be syntactically invalid.
 
 ## Arrays
 
