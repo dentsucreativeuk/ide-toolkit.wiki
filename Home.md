@@ -1,4 +1,10 @@
 # Whitespace development standards
+**Note: This document is currently a Work In Progress** and should not be referred to for active development. If you would like to contribute to the repository, please do so with the following steps:
+
+ 1. Open an issue detailing the suggested changes.
+ 2. If changes are agreed, make them in a branch and then create a pull request.
+ 3. Changes will merged once reviewed.
+
 The following guidance details our minimum level of standards for any work created by the Digital Production team.
 
 These are living 🍃 documents, and can be contributed to by any member of the team, provided a pull request is made beforehand.
