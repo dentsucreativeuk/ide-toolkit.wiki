@@ -15,11 +15,11 @@ The language within these documents are consistent and provide you as the develo
 
 ## Coding standards
 
- - [Javascript](coding/javascript.md)
+ - [Javascript](Coding/JavaScript.md)
  - CSS / SCSS (Neil?)
  - PHP (Ray?)
  - Any other languages...
 
 ## Source control standards
- 
+
  - Git (Ian?)
