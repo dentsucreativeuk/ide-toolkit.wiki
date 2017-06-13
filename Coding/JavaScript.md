@@ -15,17 +15,6 @@ It is not Whitespace policy to spend inordinate amounts of time refectoring old 
 ### Exceptions
 If the code requires refactoring due to a known and replicated issue, then syntax improvements can be crucial to improving the code and are welcomed.
 
-## Spacing & indentation
-All indentation **must** be with tabs. A single tab per level of indentation should be used.
-
-Lines should be spaced sensibly with readability in mind. Individual lines **must not** have whitespace after the last visible character.
-
-Files **do not** need to end with an empty line.
-
-### Exceptions
-If a file is using another intentation rule and was not created by our team the indentation used within the file should not be changed.
-
-
 ## Semicolons
 Semicolons **must** be used to terminate JS statements. No exceptions.
 

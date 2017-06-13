@@ -21,6 +21,7 @@ The language within these documents are consistent and provide you as the develo
 
 ## Coding standards
 
+ - [General Standards](/Whitespacers/ide-toolkit/wiki/General)
  - [Javascript](/Whitespacers/ide-toolkit/wiki/JavaScript)
  - CSS / SCSS (Neil?)
  - PHP (Ray?)
