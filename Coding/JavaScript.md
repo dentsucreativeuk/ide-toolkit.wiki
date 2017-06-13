@@ -58,11 +58,19 @@ let objectname = {
 	property: 'value',
 	property2: 'value'
 };
-```
 
-```
 // single-line style (for shorter datasets)
 let objectname = { prop1: true, prop2: false };
+```
+
+Arbitrary line breaks **must not** be created within the object.
+
+```
+// example of a invalid style
+let objectname = { prop1: true,
+	prop2: true,
+	prop3: true
+};
 ```
 
 If an object exceeds the line length requirements, it **must** be converted into a multi-line style syntax.
@@ -70,8 +78,49 @@ If an object exceeds the line length requirements, it **must** be converted into
 In all cases, property names **should not** contain quotes unless the name is reserved or would otherwise be syntactically invalid.
 
 ## Arrays
+Arrays **should** be created using the JS shorthand array notation (`[]`) and not with `new Array`.
+
+The syntactical flow for an array should largely match objects:
+
+```
+// multi-line
+let arrayname = [
+	'item1',
+	'item2',
+	'item3'
+];
+
+// single-line
+let arrayname = [1, 2, 3, 4, 5];
+```
 
 ## Functions and function invocations
+Functions may be defined either as named functions or as variable expressions:
+
+```
+// named function
+function functionName() { // ... }
+
+// variable expression
+let functionName = function() { // ... }
+
+// within an object:
+let objectname = {
+	functionName: function() {
+	
+	}
+}
+```
+
+When using the Node environment and transpiling with Babel, arrow functions may **optionally** also be used:
+
+```
+// arrow function
+var functionName = (arg) => { // .. }
+
+// arrow function, alernative
+var functionNAme = (arg) => (returned_expression)
+```
 
 ## Blocks and bracing
 
