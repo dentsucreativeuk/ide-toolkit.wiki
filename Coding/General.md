@@ -10,16 +10,18 @@
 It is not Whitespace policy to spend inordinate amounts of time refectoring old code that does not follow the standards. Code will eventually be replaced and it is not time-effective to create work consisting of purely syntactical changes.
 
 ### Exceptions
-If the code requires refactoring due to a known and replicated issue, then syntax improvements can be crucial to improving the code and are welcomed.
+1. If the code requires refactoring due to a known and replicated issue, then syntax improvements can be crucial to improving the code and are welcomed.
 
 ## Spacing & indentation
-All indentation **must** be with tabs. A single tab per level of indentation should be used.
+Unless otherwise stated in the language-specific guidance, all indentation **must** be with tabs. A single tab per level of indentation should be used.
 
 Lines should be spaced sensibly with readability in mind. Individual lines **must not** have whitespace after the last visible character.
 
-Files **do not** need to end with an empty line.
+Files **should not** end with an empty line.
 
 Individual lines **should not** exceed 80 characters in length, and **must not** exceed 100 characters in length.
 
 ### Exceptions
-If a file is using another intentation rule and was not created by our team the indentation used within the file should not be changed.
+1. Language-specific guidance may override the guidance in this document. Please read the standards document for the language you intend to code in, if it exists.
+
+2. If a file is using another intentation rule and was not created by our team the indentation used within the file should not be changed.

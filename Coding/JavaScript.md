@@ -119,22 +119,155 @@ When using the Node environment and transpiling with Babel, arrow functions may 
 var functionName = (arg) => { // .. }
 
 // arrow function, alernative
-var functionNAme = (arg) => (returned_expression)
+var functionNAme = (arg) => (returned_expression);
 ```
 
 ## Blocks and bracing
+Braces follow the [OTBS](https://en.wikipedia.org/wiki/Indent_style#Variant:_1TBS_.28OTBS.29) format. Opening blocks **must not** be on their own line, and all closing blocks **must** be after a new line. Example:
+
+```
+// correct bracing style
+if (expression) {
+	// code goes here...
+} else {
+	// more code goes here...
+}
+
+function functionName() {
+	// function body...
+}
+
+// incorrect bracing style
+if (expression)
+{
+	// code goes here...
+}
+else
+{
+	// more code goes here...
+}
+
+function functionName()
+{
+	// function body...
+}
+```
+
+Braces **must** be used whenever logical blocks are defined. There are no exceptions.
+
+```
+// don't do this
+if (expression) doathing();
+
+// or this
+if (expression)
+	doathing();
+```
+
+When defining evaluations or expressions within the clause of a logical block, a loop or other block-based construct, the parentheses **must not** include extraneous spacing. e.g:
+
+```
+// correctly spaced
+if (a === 0)
+
+// incorrectly spaced
+if ( a === 0 )
+```
 
 ## Chaining
+When chaining methods of an object or function, subsequent calls **should** be on their own line and indented one extra level. E.g:
+
+```
+// correct
+function()
+	.then(...)
+	.catch(...);
+
+// incorrect
+function().then(...).catch(...);
+```
+
+If the context of a chain of methods changes then it may **optionally** be indented one extra level. E.g:
+
+```
+$elements()
+	.addClass('classname')
+	.children()
+		.html('Some content');
+```
+
+### Exceptions
+1. If there is only one extra method in the chain and it fits within the 80 column recommended limit, it is allowed to occur on a single line.
 
 ## Variable declaration
+All variables **must be** defined a the top of their scope.
+
+When using ES6, `let` or `const` are preferred over `var`. `const` **must be** used when the variable does not change in value throughout its lifetime.
+
+```
+// correct definition
+function functionName(items) {
+	let a;
+	
+	for (a = 0; a < items.length; a += 1) {
+		// code...
+	}
+}
+
+// incorrect definition
+function functionName(items) {
+	for (let a = 0; a < items.length; a += 1) {
+		// code...
+	}
+}
+```
 
 ## Naming conventions
 
 ### Variables
+There are currently no restrictions on general variable naming except that they **must** be named consistently. If camelCase is being used, do not switch to underscore_separated names within the same project.
 
 ### Object properties and keys
+Unless referring to an object generated from an API, all property keys **should** be in camelCase. This ensures reliability with the definition of properties that transfer to the DOM as well as ensuring that properties can be referenced with dot-notation.
+
+```
+// correct property definition
+const myObject = {
+	propertyOne: 'value',
+	propertyTwo: 'value2'
+};
+
+// correct property referencing
+console.log(myObject.propertyOne)
+
+// incorrect property definition
+const myObject = {
+	property_one: 'value',
+	'property-two': 'value2'
+};
+
+// incorrect property referencing
+console.log(myObject['property-two']);
+```
+
+#### Exceptions
+1. Where a property key name cannot be controlled, dash or underscore notation may **optionally** be used.
 
 ### Modules
+Modules, classes or prototypal functions which can be instantiated with the `new` prefix **must** start with an uppercase letter. The same applies to the filename in which the module resides. E.g:
+
+```
+// MyModule.js
+module.exports = function() {
+	// code...
+};
+
+// app.js
+const MyModule = require('./MyModule');
+new MyModule();
+```
+
+Equally, if a function cannot be instantiated with the `new` operator, it **must not** start with an uppercase letter.
 
 ## Commenting
 
